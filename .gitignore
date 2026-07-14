@@ -1,0 +1,15 @@
+.gradle/
+build/
+mods/
+*.jar
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+node_modules/

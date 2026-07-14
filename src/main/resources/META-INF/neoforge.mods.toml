@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="kwmfixes"
+version="1.0.0"
+displayName="KWM Fixes"
+authors="Minemaster"
+side="SERVER"
+description='''
+Fixes vanilla ArrayIndexOutOfBoundsException in LeveledPriorityQueue.removeFirstLong()
+that occurs when the chunk distance manager's priority queue becomes desynchronized.
+'''
+
+[[mixins]]
+config="mixins.kwmfixes.json"
+
+[[dependencies.kwmfixes]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="SERVER"
+[[dependencies.kwmfixes]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.21.2)"
+    ordering="NONE"
+    side="SERVER"
